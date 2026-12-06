@@ -1,0 +1,42 @@
+name: Feedback
+description: Tell us how the Prime Seed works for you — three short questions. (Deutsch ist auch willkommen.)
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying the Prime Seed alpha. Three questions, all short.
+        You do not need to tell us what you built — the kind of work is enough.
+  - type: input
+    id: kind
+    attributes:
+      label: 1. What kind of work do you use it for?
+      description: For example research notes, a web app, data analysis, writing, a game.
+      placeholder: e.g. a small backend service
+    validations:
+      required: true
+  - type: textarea
+    id: snag
+    attributes:
+      label: 2. Where did it snag?
+      description: During the build, or later in daily work. Anything that confused you, cost time, or broke.
+    validations:
+      required: true
+  - type: dropdown
+    id: keep
+    attributes:
+      label: 3. Do you keep using it?
+      options:
+        - "Yes"
+        - "Partly — some roles or hooks"
+        - "Not sure yet"
+        - "No"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Environment (optional)
+      description: Agent and model, level 1 or 2, and the build cost if you saw it.
+      placeholder: e.g. Claude Code, Sonnet, level 2, about $2
